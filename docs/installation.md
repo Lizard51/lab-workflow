@@ -9,7 +9,7 @@ Copy the whole [`skills/lab-workflow/`](../skills/lab-workflow/) folder to the t
 В корне репозитория выполните / Run from this repository's root:
 
 ```sh
-git archive --format=zip --output=../lab-workflow-v1.0.0.zip v1.0.0
+git archive --format=zip --output=../lab-workflow-v1.0.1.zip v1.0.1
 ```
 
 Распакуйте архив и выберите папку навыка из `skills/`. / Extract the archive and use the package folder under `skills/`.

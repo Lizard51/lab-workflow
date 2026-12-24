@@ -4,6 +4,8 @@
 
 [English](README.en.md) · [Установка](docs/installation.md) · [Примеры](docs/examples.md) · [Версии](CHANGELOG.md)
 
+Для координатора рекомендован GPT-6.2 Sol High. Полную лабораторную принимает отдельный проверяющий на том же профиле. Сложные расчёты и разработку проверок можно поручить GPT-6.2 Sol Medium. [Выбор моделей](skills/lab-workflow/references/model-routing.md)
+
 ## Быстрый старт
 
 ```text

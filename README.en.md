@@ -4,6 +4,8 @@ A Codex skill for academic lab assignments. It follows the handout, verifies the
 
 [Русский](README.md) · [Installation](docs/installation.md) · [Examples (RU)](docs/examples.md) · [Changelog (RU)](CHANGELOG.md)
 
+GPT-6.2 Sol High is recommended for the coordinator and used by a separate reviewer for full lab assignments. GPT-6.2 Sol Medium handles complex calculations and test design. [Model selection (RU)](skills/lab-workflow/references/model-routing.md)
+
 ## Quick start
 
 ```text
